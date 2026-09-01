@@ -169,5 +169,5 @@ export const testimonials = [
     author: "Kunal Sharma",
     role: "Data Engineer",
     company: "LTIMindtree",
-  },
+  }
 ] as const;
